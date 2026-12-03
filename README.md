@@ -26,3 +26,4 @@
 Get the latest version of the bot, check out release notes, and download the binaries from the official releases page:
 
 👉 **[Download from Releases](../../releases)**
+ 
